@@ -132,18 +132,45 @@ Do the review edits in this order:
 
 ### 5. Sound
 
-The elements of a brief for sound:
+The elements of a sound brief:
 
 | Element | Example |
 | --- | --- |
 | **Music** | Calm and warm, no vocals. |
 | **Voice** | My own voice, no voiceover. |
-| **Starts** | Under the title, gone by the last line. |
+| **Starts and stops** | Under the title, gone by the last line. |
+
+**Say what you hear:**
+
+> "Music is too loud, wrong mood, starting too early."
+> 
+> "The music drown out the voice in the intro."
+> 
+> "The voice sounds far away."
+> 
+> "The beat drops before the logo lands."
+> 
+> "Swap the music with something calmer: piano, no vocals."(specify mood and an instrument)
+
+**Example music edit brief:**
+
+>  "Music covers her voice from 0:04 to 0:12. Make room for the voice there and bring it back after."
 
 **Example brief:**
 
 > "Put the music track already in the piece, the one called music, under the voice-over, and have it make room for the voice. Start it at 1 second."
 
+**Summary:**
+
+> 1. Say the sound in your brief: the music's mood, the voice, and where the music starts and stops.
+> 2. Describe what you hear and where, not a filter name.
+> 3. Ask the music to make room for the voice instead of turning it all down.
+> 4. Set a whole track's volume yourself in the timeline bar, then listen twice.
+
+**Words to know:**
+1. carve: Ask the music to make room for the voice, instead of only turning it down.
+2. exact change: Say what changes and to what: a time, a size, the new words. Not "redo it".
+   For eg. "Start the title at 3 seconds and make it smaller."
 ---
 
 ### 6. Name the scene, say what it becomes
