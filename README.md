@@ -76,7 +76,11 @@ Be precise with your edits, or the agent will change the entire video - or parts
 
 ### 3. Animating the logo
 
-- A short brief is enough: how long, what shape, your logo file, and any words in quotes.
+- A short brief is enough:
+  - how long,
+  - what shape,
+  - your logo file, and
+  - any words in quotes.
 - Attach the logo itself - ideally an SVG or a transparent PNG.
 - Say one move in plain words, then tune it with numbers: *overshoot to 1.08x, then settle*.
 - Say timing in seconds, and fix one thing by pointing at it.
