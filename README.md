@@ -106,15 +106,23 @@ Be precise with your edits, or the agent will change the entire video - or parts
 
 ### 4. Editing your footage
 
-Elements of an edit: **goal**, **edits**, **title**.
+Elements of an edit(footage brief): 
+  - **goal, where it plays**: "The best 45 seconds, for reels." 
+  - **edits**: "Word by word captions, white with yellow highlights."
+  - **title**: "Three mistakes new founders make."
+
+**Example edit:**
+
+> "Cut my interview to the best 45 seconds for Reels, vertical. Word by word
+> captions, white with yellow hightlights. Open on a title, "Three mistakes
+> new founders make." 
 
 Edits should not be vague, but clear and quantified.
 
-Do the edits in this order:
-
-1. **Overlays** - captions and title.
-2. **Cuts.**
-3. **Sound.**
+Do the review edits in this order:
+  1. **Overlays**: (Captions and title) "Start this title 3 seconds and make it smaller."
+  2. **Cuts**: "Keep the final sentence, and trim the into instead." (What to keep or trim, pointing and naming time and not the duration). 
+  3. **Sound**: "Music covers her voice from 0:04 to 0:12. Make room for the voice there."
 
 **Example edit:**
 
