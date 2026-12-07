@@ -173,17 +173,34 @@ The elements of a sound brief:
    For eg. "Start the title at 3 seconds and make it smaller."
 ---
 
-### 6. Name the scene, say what it becomes
+### 6. For editing, name the scene, say what it becomes
 
-Name the scenes - like *scene 3*, *the price card*, *the closing logo* - and then say what each becomes:
+- Perform scene-wise editing. So that rest of the video stays unchanged.
+- Name the targets - like *scene 3*, *the price card*, *the closing logo* - and then say what each becomes:
+- Don't use words like more premium or more energy. Use exact words instead.
 
 - **More premium:** dark navy, one gold accent, slower fades, no bouncing.
 - **More energy:** two-second scenes, every title slides in.
+- **Warmer:** background is deep orange, keep the text white.
+- Fix the ending by: "Last scene: Hold the logo 2 seconds before the fade."
 
 **Example brief:**
 
 > "Scene 2: replace the headline with one line, 'Ships in a day', on dark. Keep scenes 1 and 3 as they are."
+> 
+> "On scene 2 the headline reads, "rent sorted", in white on dark navy."
 
+**Summary:**
+
+> 1. Swap taste words for things you can see: colors, speeds, moves, seconds.
+> 2. Name the exact scene or element, or point at it.
+> 3. Say what it turns into; the rest of the video stays put.
+
+**Words to know:**
+1. scene name: Naming the exact scene to change, and what it becomes. The others stay as they are.
+   For eg. "Scene 3: Replace the stats with one line."
+2. concrete look: Things you can see, such as a dark background and one accent, instead of taste words like premium.
+   For eg. "Dark, one accent, slower fades."
 ---
 
 ### 7. Glossary
