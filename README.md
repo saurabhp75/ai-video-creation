@@ -85,6 +85,9 @@ Be precise with your edits, or the agent will change the entire video - or parts
 - Say one move in plain words, then tune it with numbers: *overshoot to 1.08x, then settle*.
 - Say timing in seconds, and fix one thing by pointing at it.
 
+**Example Move:**
+  > "Grow in from center, slide up and settle, draw the outline then fill."
+
 **Animation vocabulary:**
 
 | Term | Meaning |
