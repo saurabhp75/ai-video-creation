@@ -455,10 +455,18 @@ Give camera a speed profile:
 ![Motion reference (Screenshot 2026-10-29 at 5.22.59 PM)](Attachments/DE0AB16A-6FAD-439E-A78B-FF63C4345703.png)
 
 - The last layer is motion and finish: ease, overshoot, stagger, smear and glow, on a shot whose beats are already right.
-- Name the ease for each move and say how long it takes.
-- Say an overshoot as a number, like 1.12x, then settle to 1.0x.
+- Name the ease for each move and say how long it takes. For eg. "Ease out over 0.4s".
+- For pop: Say an overshoot as a number, like 1.12x, then settle to 1.0x. For eg. tiles overshoot to 1.12x, then settle to 1x by 0.42s.
+- For stagger: Tiles at one frame apart.
 - Put a one-frame smear on very fast moves, and keep a stagger to one gap.
+- Smear(fast move): One frame, along the line of travel. (Only on fast moves).
 - End with a never list, and say every earlier time stays.
+  - No hand cursor.
+  - No dissolve.
+  - No bold type.
+  - No blur past 11 pixels.
+ 
+- vague: Redo the timing too. exact: Keep every time from before.
 
 **Example:**
 
@@ -470,6 +478,13 @@ Give camera a speed profile:
 > - The word "Drop" in the drop area brightens at 0.54 to 0.58 s and a glint runs right through the phrase until 0.79 s.
 > - Headline: each word arrives with a one-frame sideways smear, then is sharp. The whole line starts at 1.39x and shrinks through 1.0x at 3.21 s, and keeps shrinking with no hold.
 > - Never: a hand cursor, a dissolve, a headline that slides in as one block, bold type, blur past 11 px. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them."
+
+**Summary:**
+> 1. The last layer is motion and finish: ease, overshoot, stagger, smear and glow, on a shot whose beats are already right.
+> 2. Name the ease for each move and say how long it takes.
+> 3. Say an overshoot as a number, like 1.12x, then settle to 1.0x.
+> 4. Put a one-frame smear on very fast moves, and keep a stagger to one gap.
+> 5. End with a never list, and say every earlier time stays.
 
 ---
 
