@@ -76,10 +76,17 @@ Be precise with your edits, or the agent will change the entire video - or parts
 
 ### 3. Animating the logo
 
-- A short brief is enough: how long, what shape, your logo file, and any words in quotes.
+- A short brief is enough:
+  - how long,
+  - what shape,
+  - your logo file, and
+  - any words in quotes.
 - Attach the logo itself - ideally an SVG or a transparent PNG.
 - Say one move in plain words, then tune it with numbers: *overshoot to 1.08x, then settle*.
 - Say timing in seconds, and fix one thing by pointing at it.
+
+**Example Move:**
+  > "Grow in from center, slide up and settle, draw the outline then fill."
 
 **Animation vocabulary:**
 
@@ -99,15 +106,23 @@ Be precise with your edits, or the agent will change the entire video - or parts
 
 ### 4. Editing your footage
 
-Elements of an edit: **goal**, **edits**, **title**.
+Elements of an edit(footage brief): 
+  - **goal, where it plays**: "The best 45 seconds, for reels." 
+  - **edits**: "Word by word captions, white with yellow highlights."
+  - **title**: "Three mistakes new founders make."
+
+**Example edit:**
+
+> "Cut my interview to the best 45 seconds for Reels, vertical. Word by word
+> captions, white with yellow hightlights. Open on a title, "Three mistakes
+> new founders make." 
 
 Edits should not be vague, but clear and quantified.
 
-Do the edits in this order:
-
-1. **Overlays** - captions and title.
-2. **Cuts.**
-3. **Sound.**
+Do the review edits in this order:
+  1. **Overlays**: (Captions and title) "Start this title 3 seconds and make it smaller."
+  2. **Cuts**: "Keep the final sentence, and trim the into instead." (What to keep or trim, pointing and naming time and not the duration). 
+  3. **Sound**: "Music covers her voice from 0:04 to 0:12. Make room for the voice there."
 
 **Example edit:**
 
@@ -117,37 +132,84 @@ Do the edits in this order:
 
 ### 5. Sound
 
-The elements of a brief for sound:
+The elements of a sound brief:
 
 | Element | Example |
 | --- | --- |
 | **Music** | Calm and warm, no vocals. |
 | **Voice** | My own voice, no voiceover. |
-| **Starts** | Under the title, gone by the last line. |
+| **Starts and stops** | Under the title, gone by the last line. |
+
+**Say what you hear:**
+
+> "Music is too loud, wrong mood, starting too early."
+> 
+> "The music drown out the voice in the intro."
+> 
+> "The voice sounds far away."
+> 
+> "The beat drops before the logo lands."
+> 
+> "Swap the music with something calmer: piano, no vocals."(specify mood and an instrument)
+
+**Example music edit brief:**
+
+>  "Music covers her voice from 0:04 to 0:12. Make room for the voice there and bring it back after."
 
 **Example brief:**
 
 > "Put the music track already in the piece, the one called music, under the voice-over, and have it make room for the voice. Start it at 1 second."
 
+**Summary:**
+
+> 1. Say the sound in your brief: the music's mood, the voice, and where the music starts and stops.
+> 2. Describe what you hear and where, not a filter name.
+> 3. Ask the music to make room for the voice instead of turning it all down.
+> 4. Set a whole track's volume yourself in the timeline bar, then listen twice.
+
+**Words to know:**
+1. carve: Ask the music to make room for the voice, instead of only turning it down.
+2. exact change: Say what changes and to what: a time, a size, the new words. Not "redo it".
+   For eg. "Start the title at 3 seconds and make it smaller."
 ---
 
-### 6. Name the scene, say what it becomes
+### 6. For editing, name the scene, say what it becomes
 
-Name the scenes - like *scene 3*, *the price card*, *the closing logo* - and then say what each becomes:
+- Perform scene-wise editing. So that rest of the video stays unchanged.
+- Name the targets - like *scene 3*, *the price card*, *the closing logo* - and then say what each becomes:
+- Don't use words like more premium or more energy. Use exact words instead.
 
 - **More premium:** dark navy, one gold accent, slower fades, no bouncing.
 - **More energy:** two-second scenes, every title slides in.
+- **Warmer:** background is deep orange, keep the text white.
+- Fix the ending by: "Last scene: Hold the logo 2 seconds before the fade."
 
 **Example brief:**
 
 > "Scene 2: replace the headline with one line, 'Ships in a day', on dark. Keep scenes 1 and 3 as they are."
+> 
+> "On scene 2 the headline reads, "rent sorted", in white on dark navy."
 
+**Summary:**
+
+> 1. Swap taste words for things you can see: colors, speeds, moves, seconds.
+> 2. Name the exact scene or element, or point at it.
+> 3. Say what it turns into; the rest of the video stays put.
+
+**Words to know:**
+1. scene name: Naming the exact scene to change, and what it becomes. The others stay as they are.
+   For eg. "Scene 3: Replace the stats with one line."
+2. concrete look: Things you can see, such as a dark background and one accent, instead of taste words like premium.
+   For eg. "Dark, one accent, slower fades."
 ---
 
 ### 7. Glossary
 
-Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect ratio**, **Opacity**, **Crop**, **Loop**.
+Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect ratio** .
 
+- **Opacity:** How see through, 100 solid, 0 invisible. Fade is opacity moving between them.
+- **Crop:** Cut away the edges so part shows.
+- **Loop:** Play again from the start, no jump.
 - **Beat:** A change on screen that has a time - for example a word appearing or a cut landing. A shot is a list of beats.
 - **Shot:** One unbroken piece of picture with no cut inside it. A scene is a place and a moment, made of one or more shots, so "the second scene" and "the second shot" are different asks.
 - **Storyboard:** The shot as still frames: one for each key moment, each held at a named time, with nothing moving yet.
@@ -169,6 +231,7 @@ Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect 
 - **Hold:** Staying still on purpose after something lands, so the viewer can take it in. Half a second after a headline is often what makes it readable.
 - **Named times:** Naming the exact seconds something should happen, so the agent can set them.
 - **Anchor:** What a beat's time is based on: the music's tempo, the words spoken, how long text takes to read, how long a move takes to follow, or where the story needs weight.
+- **Named times:** Naming the exact seconds something should happen, so the agent can set them.
 
 **Be specific with numbers:**
 
@@ -178,6 +241,13 @@ Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect 
 **Example prompt:**
 
 > "Make a 4 second, 1920x1080, 24 fps teaser for Orbit in two scenes: the first says 'One line.' and the second says 'One launch.' Switch from the first scene to the second at 2 seconds with a hard cut. The headline enters with an ease-out over 0.4 seconds, then holds for half a second before the end."
+> "A hard cut at 2 seconds, ease out over 0.2 seconds, then holds 0.5 seconds."
+
+**Summary:**
+> 1. Use the words the agent knows: canvas, composition, timeline, frame, fps, resolution, shot, beat, bpm, scrub, the four cuts, push in, pan, tween, the ease family, opacity, crop, loop and hold.
+> 2. Say the canvas first: its length, its size in pixels, its fps and its shape, like 9:16 for Reels.
+> 3. Name the cut: a plain cut may come back softened into a dissolve, so say hard cut.
+> 4. Name the ease and how long it takes, and add a hold so a headline can be read.
 
 ---
 
@@ -190,6 +260,7 @@ Build a shot in four layers, in order:
 3. Camera and transitions
 4. Motion and finish
 
+Every shot is built in layers, so the final result is easy to check. One message/brief for each layer.
 A storyboard is the shot as still frames - one for each key moment, each held at a named time.
 
 **Components of a storyboard:**
@@ -199,12 +270,18 @@ A storyboard is the shot as still frames - one for each key moment, each held at
 
 Check two named frames - size and position first - before you send the next layer.
 
-Every shot is built in layers, so the final result is easy to check.
-
 **What is a storyboard?**
 - It is a shot described in still frames: one frame for each key moment.
 - Each frame is held at a named time.
 - Nothing is moving yet.
+
+**Example Storyboard:**
+> Canvas: 4.5 seconds, 1920x1080, 20 fps
+> background: Near-black gradient
+> Inter, regular, size in pixels
+> Names: One for every object like modal, tile and headline etc
+>
+> Example of panel size: Panel spans from 7 to 93 percent of the width.
 
 **Example:**
 
@@ -219,17 +296,53 @@ Every shot is built in layers, so the final result is easy to check.
 >
 > Show the stills at these times: heading and card at 0.2 s; panel, drop area, cursor and cards at 0.4 s; the label at 1.8 s; the grid at 2.4 s; the headline at 4.3 s."
 
+**Summary:**
+> 1. Build a shot in four layers: storyboard, timing, camera and transitions, then motion and finish.
+> 2. A storyboard is the shot as still frames, one for each key moment, each held at a named time.
+> 3. It names the canvas, the background and the type in pixels, and builds every object at its final size with a plain name.
+> 4. Check two named frames, size and position first, before you send the next layer.
+
 ---
 
 ### 9. Timing
 
-Examples of a beat:
+We need to work on timing after Storyboard in done.
+
+Call each change a beat. Examples of a beat:
 - A word appears.
 - A card leaves.
 - A cut lands.
 
+A shot is a list of beats.
+
 Find the anchor for each beat: sound, reading, motion or story.
 
+When sound is anchor. At 120 beats a minute, one beat is 0.5 seconds:
+1. 1.0 seconds: A cut lands on the beat.
+2. 1.25 seconds: A small pop on the half beat.
+3. 2.0 seconds: A big reveal on the fourth beat.
+
+When voice is anchor. The reading speed of 3 words a second plus a hold is ok 
+1. 0.0 seconds: A sentence starts.
+2. 1.8 seconds: A keyword is spoken, its caption pops.
+3. 2.4 seconds: A pause, the cut lands here.
+
+Motion needs time to follow:
+1. A carry: About half a second.
+2. A pop: About third of a second.
+3. Then a hold.
+
+The orbit shot:
+1. 0.33s: Cut: The opening card has said its one line.
+2. 0.79 - 1.33s: Carry: Half a second to follow the cards.
+3. 1.67s: Tiles start one frame apart, like one pour.
+4. 2.71 - 3s: Four words, a tap apart.
+
+Best practices:
+1. Group small beats under one big beat.
+2. No two big beats within a third of a second.
+3. A breath before a payoff.
+   
 - A beat is a change on screen with a time: a word appears, a card leaves, a cut lands. Every beat needs an anchor.
 - **Anchor every beat:** to the music's tempo, to the words spoken, to reading time (about three words a second) or to how long a move takes to follow.
 - At 120 beats a minute a beat is half a second: land cuts on the beats and small pops on the half beats.
@@ -261,6 +374,13 @@ Find the anchor for each beat: sound, reading, motion or story.
 > - The headline words appear at 2.71 s ("Launch"), 2.83 s ("from"), 2.92 s ("your") and 3.00 s ("clips").
 > - Everything else stays exactly where the first message put it. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them."
 
+**Summary:**
+> 1. A beat is a change on screen with a time: a word appears, a card leaves, a cut lands.
+> 2. Anchor every beat: to the music's tempo, to the words spoken, to reading time (about three words a second) or to how long a move takes to follow.
+> 3. At 120 beats a minute a beat is half a second: land cuts on the beats and small pops on the half beats.
+> 4. Group small beats under one big beat, keep big beats a third of a second apart, and leave a breath before the payoff.
+> 5. Say each time in seconds, keep this layer to pops and cuts, then scrub to each beat.
+
 ---
 
 ### 10. Camera and transitions
@@ -278,6 +398,15 @@ Using one camera gives uniformity in the shots.
 - Hard cut.
 - Matched cut.
 - Zoom cut.
+
+**Examples:**
+> A hard cut at 0.33s, no fade.
+
+Give camera a speed profile:
+1. 0.33 to 0.83: Fast zoom out to 1.07x
+2. 0.83 to 2.63: Slow, to 0.90x
+3. 2.63 to 3.33: Fast again, to 0.65x
+4. 3.33 to 4.5: Slow, to 0.60x
 
 ![Cut types (Screenshot 2026-10-29 at 5.10.05 PM)](Attachments/987352BF-9C4F-4267-B24E-F6CB14E1139B.png)
 
@@ -302,6 +431,13 @@ Using one camera gives uniformity in the shots.
 > - From 2.63 s blur [#camera] to about 11 px, and darken the scene with a separate dark veil [#dim] placed above [#camera] and below [#overlay]. Never change the camera wrapper's own opacity, and never blur the headline.
 > - Check it at 0.40 s and 0.70 s: at 0.40 s no header is visible; at 0.70 s the header is just coming down through the top edge. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them."
 
+
+**Summary:**
+> 1. The camera layer gives a scene one camera: a single wrapper that zooms, with the cursor and headline above it.
+> 2. Name the cut: a hard cut is an instant switch, a match cut carries a move across it, a zoom cut pushes in and pulls back.
+> 3. Say what the frame shows either side of the cut, not only the number behind it.
+> 4. Give the camera a speed profile: fast after a cut, slow while things happen, and never still.
+
 ---
 
 ### 11. Motion and finish
@@ -319,10 +455,18 @@ Using one camera gives uniformity in the shots.
 ![Motion reference (Screenshot 2026-10-29 at 5.22.59 PM)](Attachments/DE0AB16A-6FAD-439E-A78B-FF63C4345703.png)
 
 - The last layer is motion and finish: ease, overshoot, stagger, smear and glow, on a shot whose beats are already right.
-- Name the ease for each move and say how long it takes.
-- Say an overshoot as a number, like 1.12x, then settle to 1.0x.
+- Name the ease for each move and say how long it takes. For eg. "Ease out over 0.4s".
+- For pop: Say an overshoot as a number, like 1.12x, then settle to 1.0x. For eg. tiles overshoot to 1.12x, then settle to 1x by 0.42s.
+- For stagger: Tiles at one frame apart.
 - Put a one-frame smear on very fast moves, and keep a stagger to one gap.
+- Smear(fast move): One frame, along the line of travel. (Only on fast moves).
 - End with a never list, and say every earlier time stays.
+  - No hand cursor.
+  - No dissolve.
+  - No bold type.
+  - No blur past 11 pixels.
+ 
+- vague: Redo the timing too. exact: Keep every time from before.
 
 **Example:**
 
@@ -334,6 +478,13 @@ Using one camera gives uniformity in the shots.
 > - The word "Drop" in the drop area brightens at 0.54 to 0.58 s and a glint runs right through the phrase until 0.79 s.
 > - Headline: each word arrives with a one-frame sideways smear, then is sharp. The whole line starts at 1.39x and shrinks through 1.0x at 3.21 s, and keeps shrinking with no hold.
 > - Never: a hand cursor, a dissolve, a headline that slides in as one block, bold type, blur past 11 px. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them."
+
+**Summary:**
+> 1. The last layer is motion and finish: ease, overshoot, stagger, smear and glow, on a shot whose beats are already right.
+> 2. Name the ease for each move and say how long it takes.
+> 3. Say an overshoot as a number, like 1.12x, then settle to 1.0x.
+> 4. Put a one-frame smear on very fast moves, and keep a stagger to one gap.
+> 5. End with a never list, and say every earlier time stays.
 
 ---
 
@@ -398,6 +549,12 @@ To create a single shot:
 > - The hero's pull-back from 3.04 to 3.62 s is a strong ease-out (power3.out): fast just after the cut, then slowing.
 > - The hero has clean edges and no glow on its letters; the glow stays behind it.
 > - Never: a typewriter cursor, letters that fade in, a random cloud of letters, a white flash at the cut, a bold hero, a fade between the tiny word and the hero. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them.
+
+**Summary:**
+> 1. Send a shot in four layers, in order: storyboard, timing, camera and transitions, then motion and finish.
+> 2. Look at the named frames after every send, before you send the next.
+> 3. If a layer misses, repeat only that layer and name the miss.
+> 4. Run the Check once, after the motion and finish layer.
 
 ---
 
