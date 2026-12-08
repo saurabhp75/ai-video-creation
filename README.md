@@ -399,6 +399,15 @@ Using one camera gives uniformity in the shots.
 - Matched cut.
 - Zoom cut.
 
+**Examples:**
+> A hard cut at 0.33s, no fade.
+
+Give camera a speed profile:
+1. 0.33 to 0.83: Fast zoom out to 1.07x
+2. 0.83 to 2.63: Slow, to 0.90x
+3. 2.63 to 3.33: Fast again, to 0.65x
+4. 3.33 to 4.5: Slow, to 0.60x
+
 ![Cut types (Screenshot 2026-10-29 at 5.10.05 PM)](Attachments/987352BF-9C4F-4267-B24E-F6CB14E1139B.png)
 
 ![Cut types (Screenshot 2026-10-29 at 5.11.51 PM)](Attachments/B5BC0EA8-2DA8-4FA4-A61D-32CBB0F5E36B.png)
@@ -421,6 +430,13 @@ Using one camera gives uniformity in the shots.
 > - From 2.63 s it speeds up again, to about 0.65x by 3.33 s, then slowly to 0.60x at 4.5 s. The camera never holds still.
 > - From 2.63 s blur [#camera] to about 11 px, and darken the scene with a separate dark veil [#dim] placed above [#camera] and below [#overlay]. Never change the camera wrapper's own opacity, and never blur the headline.
 > - Check it at 0.40 s and 0.70 s: at 0.40 s no header is visible; at 0.70 s the header is just coming down through the top edge. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them."
+
+
+**Summary:**
+> 1. The camera layer gives a scene one camera: a single wrapper that zooms, with the cursor and headline above it.
+> 2. Name the cut: a hard cut is an instant switch, a match cut carries a move across it, a zoom cut pushes in and pulls back.
+> 3. Say what the frame shows either side of the cut, not only the number behind it.
+> 4. Give the camera a speed profile: fast after a cut, slow while things happen, and never still.
 
 ---
 
