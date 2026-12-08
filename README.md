@@ -306,13 +306,43 @@ Check two named frames - size and position first - before you send the next laye
 
 ### 9. Timing
 
-Examples of a beat:
+We need to work on timing after Storyboard in done.
+
+Call each change a beat. Examples of a beat:
 - A word appears.
 - A card leaves.
 - A cut lands.
 
+A shot is a list of beats.
+
 Find the anchor for each beat: sound, reading, motion or story.
 
+When sound is anchor. At 120 beats a minute, one beat is 0.5 seconds:
+1. 1.0 seconds: A cut lands on the beat.
+2. 1.25 seconds: A small pop on the half beat.
+3. 2.0 seconds: A big reveal on the fourth beat.
+
+When voice is anchor. The reading speed of 3 words a second plus a hold is ok 
+1. 0.0 seconds: A sentence starts.
+2. 1.8 seconds: A keyword is spoken, its caption pops.
+3. 2.4 seconds: A pause, the cut lands here.
+
+Motion needs time to follow:
+1. A carry: About half a second.
+2. A pop: About third of a second.
+3. Then a hold.
+
+The orbit shot:
+1. 0.33s: Cut: The opening card has said its one line.
+2. 0.79 - 1.33s: Carry: Half a second to follow the cards.
+3. 1.67s: Tiles start one frame apart, like one pour.
+4. 2.71 - 3s: Four words, a tap apart.
+
+Best practices:
+1. Group small beats under one big beat.
+2. No two big beats within a third of a second.
+3. A breath before a payoff.
+   
 - A beat is a change on screen with a time: a word appears, a card leaves, a cut lands. Every beat needs an anchor.
 - **Anchor every beat:** to the music's tempo, to the words spoken, to reading time (about three words a second) or to how long a move takes to follow.
 - At 120 beats a minute a beat is half a second: land cuts on the beats and small pops on the half beats.
@@ -343,6 +373,13 @@ Find the anchor for each beat: sound, reading, motion or story.
 > - From 1.67 s the 12 tiles appear one per frame in reading order (a frame is 0.042 s), so all 12 are there by 2.13 s.
 > - The headline words appear at 2.71 s ("Launch"), 2.83 s ("from"), 2.92 s ("your") and 3.00 s ("clips").
 > - Everything else stays exactly where the first message put it. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them."
+
+**Summary:**
+> 1. A beat is a change on screen with a time: a word appears, a card leaves, a cut lands.
+> 2. Anchor every beat: to the music's tempo, to the words spoken, to reading time (about three words a second) or to how long a move takes to follow.
+> 3. At 120 beats a minute a beat is half a second: land cuts on the beats and small pops on the half beats.
+> 4. Group small beats under one big beat, keep big beats a third of a second apart, and leave a breath before the payoff.
+> 5. Say each time in seconds, keep this layer to pops and cuts, then scrub to each beat.
 
 ---
 
