@@ -205,8 +205,11 @@ The elements of a sound brief:
 
 ### 7. Glossary
 
-Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect ratio**, **Opacity**, **Crop**, **Loop**.
+Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect ratio** .
 
+- **Opacity:** How see through, 100 solid, 0 invisible. Fade is opacity moving between them.
+- **Crop:** Cut away the edges so part shows.
+- **Loop:** Play again from the start, no jump.
 - **Beat:** A change on screen that has a time - for example a word appearing or a cut landing. A shot is a list of beats.
 - **Shot:** One unbroken piece of picture with no cut inside it. A scene is a place and a moment, made of one or more shots, so "the second scene" and "the second shot" are different asks.
 - **Storyboard:** The shot as still frames: one for each key moment, each held at a named time, with nothing moving yet.
@@ -237,6 +240,13 @@ Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect 
 **Example prompt:**
 
 > "Make a 4 second, 1920x1080, 24 fps teaser for Orbit in two scenes: the first says 'One line.' and the second says 'One launch.' Switch from the first scene to the second at 2 seconds with a hard cut. The headline enters with an ease-out over 0.4 seconds, then holds for half a second before the end."
+> "A hard cut at 2 seconds, ease out over 0.2 seconds, then holds 0.5 seconds."
+
+**Summary:**
+> 1. Use the words the agent knows: canvas, composition, timeline, frame, fps, resolution, shot, beat, bpm, scrub, the four cuts, push in, pan, tween, the ease family, opacity, crop, loop and hold.
+> 2. Say the canvas first: its length, its size in pixels, its fps and its shape, like 9:16 for Reels.
+> 3. Name the cut: a plain cut may come back softened into a dissolve, so say hard cut.
+> 4. Name the ease and how long it takes, and add a hold so a headline can be read.
 
 ---
 
