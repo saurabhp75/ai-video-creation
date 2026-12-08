@@ -231,6 +231,7 @@ Core timeline terms: **Timeline**, **Frame**, **Fps**, **Resolution**, **Aspect 
 - **Hold:** Staying still on purpose after something lands, so the viewer can take it in. Half a second after a headline is often what makes it readable.
 - **Named times:** Naming the exact seconds something should happen, so the agent can set them.
 - **Anchor:** What a beat's time is based on: the music's tempo, the words spoken, how long text takes to read, how long a move takes to follow, or where the story needs weight.
+- **Named times:** Naming the exact seconds something should happen, so the agent can set them.
 
 **Be specific with numbers:**
 
@@ -259,6 +260,7 @@ Build a shot in four layers, in order:
 3. Camera and transitions
 4. Motion and finish
 
+Every shot is built in layers, so the final result is easy to check. One message/brief for each layer.
 A storyboard is the shot as still frames - one for each key moment, each held at a named time.
 
 **Components of a storyboard:**
@@ -268,12 +270,18 @@ A storyboard is the shot as still frames - one for each key moment, each held at
 
 Check two named frames - size and position first - before you send the next layer.
 
-Every shot is built in layers, so the final result is easy to check.
-
 **What is a storyboard?**
 - It is a shot described in still frames: one frame for each key moment.
 - Each frame is held at a named time.
 - Nothing is moving yet.
+
+**Example Storyboard:**
+> Canvas: 4.5 seconds, 1920x1080, 20 fps
+> background: Near-black gradient
+> Inter, regular, size in pixels
+> Names: One for every object like modal, tile and headline etc
+>
+> Example of panel size: Panel spans from 7 to 93 percent of the width.
 
 **Example:**
 
@@ -287,6 +295,12 @@ Every shot is built in layers, so the final result is easy to check.
 > - The cursor [#cursor], also in [#overlay]: a white arrow with a 3 px black outline and a light shadow, about 4% of the frame width, tip at x 0.80, y 0.25. With it four fanned drag cards [.drag], each a rounded portrait card (radius about 20 px) 11% of the frame width by 25% of the frame height holding a clip (clip-09, clip-08, clip-07, clip-03, back to front), tilted about 5 degrees either way, the fan spanning about x 0.51 to 1.02 and y 0.00 to 0.56. Both are in [#overlay] and sit at this place at 0.33 s.
 >
 > Show the stills at these times: heading and card at 0.2 s; panel, drop area, cursor and cards at 0.4 s; the label at 1.8 s; the grid at 2.4 s; the headline at 4.3 s."
+
+**Summary:**
+> 1. Build a shot in four layers: storyboard, timing, camera and transitions, then motion and finish.
+> 2. A storyboard is the shot as still frames, one for each key moment, each held at a named time.
+> 3. It names the canvas, the background and the type in pixels, and builds every object at its final size with a plain name.
+> 4. Check two named frames, size and position first, before you send the next layer.
 
 ---
 
