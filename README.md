@@ -550,6 +550,12 @@ To create a single shot:
 > - The hero has clean edges and no glow on its letters; the glow stays behind it.
 > - Never: a typewriter cursor, letters that fade in, a random cloud of letters, a white flash at the cut, a bold hero, a fade between the tiny word and the hero. Write every tween as its own plain call: a plain number for its start time and plain numbers for its values and ease, with no helper functions, loops or arithmetic in tween calls, so the Check can read them.
 
+**Summary:**
+> 1. Send a shot in four layers, in order: storyboard, timing, camera and transitions, then motion and finish.
+> 2. Look at the named frames after every send, before you send the next.
+> 3. If a layer misses, repeat only that layer and name the miss.
+> 4. Run the Check once, after the motion and finish layer.
+
 ---
 
 ## Part 2: Components of a Video
