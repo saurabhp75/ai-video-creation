@@ -154,5 +154,3 @@ Use our mint cursor as the on-screen pointer — it should visibly move between 
 → On-brand, on-message, 85–90% there on the first pass.
 
 ---
-
-Made with HyperFrames · hyperframes.heygen.com
